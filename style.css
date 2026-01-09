@@ -1,0 +1,107 @@
+/* IMPORT FONTS: Merriweather (Classic) & Roboto (Modern) */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Roboto:wght@400;500&display=swap');
+
+/* GLOBAL SETTINGS */
+html, body, [class*="css"] {
+    font-family: 'Roboto', sans-serif;
+    color: #2D3436;
+}
+
+/* 1. APP BACKGROUND - Rich & Gradient */
+.stApp {
+    /* A soft, organic gradient from top-left to bottom-right */
+    background: linear-gradient(135deg, #fdfbf7 0%, #e8f5e9 100%);
+    background-attachment: fixed;
+}
+
+/* 2. SIDEBAR - Bold & textured */
+[data-testid="stSidebar"] {
+    background-color: #1b4332; /* Deep British Racing Green */
+    border-right: 5px solid #d4a373; /* Gold/Wood accent border */
+}
+
+/* Sidebar Text */
+[data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2, [data-testid="stSidebar"] div {
+    color: #ffffff !important;
+}
+
+/* 3. HEADERS - The "Official" Look */
+h1, h2, h3 {
+    font-family: 'Merriweather', serif; /* Serif font looks more expensive */
+    color: #081c15;
+    text-transform: capitalize;
+    letter-spacing: -0.5px;
+}
+
+/* 4. CARDS - Defined & Solid */
+div[data-testid="metric-container"], .css-card {
+    background-color: #ffffff;
+    border: 2px solid #2d6a4f; /* Visible Green Border */
+    box-shadow: 5px 5px 0px rgba(45, 106, 79, 0.2); /* "Pop-out" hard shadow */
+    border-radius: 8px;
+    padding: 15px;
+}
+
+/* Metric Value Text */
+div[data-testid="metric-container"] label {
+    font-weight: bold;
+    color: #2d6a4f;
+}
+
+/* 5. BUTTONS - High Contrast */
+.stButton > button {
+    background-color: #d4a373; /* Earthy Gold */
+    color: #000000;
+    border: 2px solid #000000;
+    border-radius: 0px; /* Square buttons are bolder */
+    font-family: 'Roboto', sans-serif;
+    text-transform: uppercase;
+    font-weight: 900;
+    box-shadow: 4px 4px 0px #000000; /* Retro Pop Shadow */
+    transition: all 0.1s ease-in-out;
+}
+
+.stButton > button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #000000;
+    background-color: #e9c46a;
+}
+
+.stButton > button:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px #000000;
+}
+
+/* 6. INPUT FIELDS - Solid */
+.stTextInput > div > div > input, 
+.stNumberInput > div > div > input,
+.stTextArea > div > div > textarea {
+    background-color: #ffffff;
+    border: 2px solid #2d6a4f;
+    border-radius: 4px;
+    color: #000;
+}
+
+/* 7. TABS - distinct */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: #fff;
+    border: 2px solid #2d6a4f;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #2d6a4f !important;
+    color: #fff !important;
+}
+
+/* 8. ALERTS */
+.stAlert {
+    border: 2px solid #000;
+    background-color: #fff3cd; /* Warm yellow warning default */
+    color: #000;
+}
